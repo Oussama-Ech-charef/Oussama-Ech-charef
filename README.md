@@ -125,7 +125,7 @@ A responsive e-commerce website featuring product listings, product details, sea
 I'm always interested in learning, building useful products, and connecting with other developers.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/oussama-ch/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/oussamaech-charef/">LinkedIn</a>
   •
   <a href="https://x.com/oussamaEcharef">X</a>
   •
