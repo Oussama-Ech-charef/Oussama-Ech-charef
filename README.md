@@ -40,7 +40,7 @@ contact:   oussamaechcharef72@gmail.com
 ```
 
 - Studied **Web Development** in Year 1 at **SoliCode**, currently pursuing Year 2 in **Mobile Development**.
-- Developing modern web & mobile applications using **Laravel**, **PHP**, **JavaScript**, **React**, **Kotlin**, and **MySQL**.
+- Building web applications with **PHP**, **MySQL**, and **JavaScript**, and currently learning **Kotlin**, **Laravel**, and **React**.
 - Continuously learning new technologies and sharpening full-stack & mobile skills.
 - Interested in clean UI/UX design, maintainable code, and web security.
 - Open to collaborating on interesting projects and open-source contributions.
@@ -48,6 +48,8 @@ contact:   oussamaechcharef72@gmail.com
 ---
 
 ### `root@oussama:~$` `cat /etc/stack.conf`
+
+> Tools I've worked with or am currently learning (e.g. Kotlin, Laravel, React).
 
 <table width="100%">
   <tr>
