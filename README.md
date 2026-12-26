@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://links-sh.vercel.app/">
+  <a href="https://oussama-links.vercel.app/">
     <img src="https://img.shields.io/badge/PORTFOLIO-1a0b0b?style=flat-square&logo=vercel&logoColor=d41111" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/oussamaech-charef/">
