@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=1000&color=D41111&center=true&vCenter=true&width=640&lines=%3E_+root%40oussama%3A~%24+whoami;OUSSAMA+ECH-CHAREF;FULL-STACK+WEB+DEVELOPER" alt="Terminal Typing Banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2600&pause=600&color=D41111&center=true&vCenter=true&width=640&lines=%3E_+root%40oussama%3A~%24+whoami;OUSSAMA+ECH-CHAREF;FULL-STACK+%26+MOBILE+DEV" alt="Terminal Typing Banner" />
 </p>
 
 <p align="center">
-  <code>[ STATUS: ONLINE ]</code> &nbsp;•&nbsp; <code>LOC: Tangier, Morocco</code> &nbsp;•&nbsp; <code>ROLE: Web Developer</code>
+  <code>[ STATUS: ONLINE ]</code> &nbsp;•&nbsp; <code>LOC: Tangier, Morocco</code> &nbsp;•&nbsp; <code>ROLE: Full-Stack &amp; Mobile</code>
 </p>
 
 <p align="center">
@@ -91,8 +91,8 @@ contact:   oussamaechcharef72@gmail.com
         <img src="https://img.shields.io/badge/UML_Diagrams-1a1a1a?style=flat-square&logo=mermaid&logoColor=d41111" alt="UML Diagrams" />
       </p>
     </td>
-    <td width="48%" align="right" valign="middle">
-      <p align="right"><code>root@oussama:~/stack$ ./run.sh</code></p>
+    <td width="48%" align="center" valign="middle">
+      <p align="center"><code>root@oussama:~/stack$ ./run.sh</code></p>
       <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=1800&pause=400&color=D41111&background=0F0F0F&center=true&vCenter=true&width=420&height=280&lines=%3E+HTML5+%2F+CSS3;%3E+JavaScript;%3E+React+%2F+Alpine.js;%3E+Tailwind+%2F+Bootstrap;%3E+PHP+%2F+Laravel;%3E+Node.js+%2F+REST+APIs;%3E+Kotlin+%2F+Android;%3E+React+Native;%3E+MySQL+%2F+SQLite;%3E+Supabase;%3E+Git+%2F+GitHub+%2F+Vercel;%3E+Figma+%2F+Stitch+%2F+Canva;%3E+UML+Diagrams" alt="Animated Stack Terminal" />
     </td>
   </tr>
