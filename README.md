@@ -35,7 +35,7 @@ location:  Tangier, Morocco
 education: SoliCode (Year 1: Web Dev // Year 2: Mobile Dev - Current)
 focus:     Web Apps, Mobile Apps, Clean UI/UX & Web Security
 status:    ONLINE // Continuously learning new technologies
-website:   https://links-sh.vercel.app/
+website:   https://oussama-links.vercel.app/
 contact:   oussamaechcharef72@gmail.com
 ```
 
