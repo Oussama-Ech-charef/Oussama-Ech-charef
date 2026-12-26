@@ -16,9 +16,6 @@
   <a href="https://x.com/oussamaEcharef">
     <img src="https://img.shields.io/badge/X-1a0b0b?style=flat-square&logo=x&logoColor=d41111" alt="X" />
   </a>
-  <a href="https://wa.me/212678831471">
-    <img src="https://img.shields.io/badge/WHATSAPP-1a0b0b?style=flat-square&logo=whatsapp&logoColor=d41111" alt="WhatsApp" />
-  </a>
   <a href="mailto:oussamaechcharef72@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-1a0b0b?style=flat-square&logo=gmail&logoColor=d41111" alt="Email" />
   </a>
@@ -135,8 +132,6 @@ I'm always interested in learning, building useful products, and connecting with
   <a href="https://www.linkedin.com/in/oussamaech-charef/">LinkedIn</a>
   &nbsp;//&nbsp;
   <a href="https://x.com/oussamaEcharef">X</a>
-  &nbsp;//&nbsp;
-  <a href="https://wa.me/212678831471">WhatsApp</a>
   &nbsp;//&nbsp;
   <a href="mailto:oussamaechcharef72@gmail.com">Email Me</a>
   &nbsp;//&nbsp;
